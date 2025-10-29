@@ -19,24 +19,6 @@ echo "<p>Gallery section</p>" >> index.html
 git add .
 git commit -m "5️⃣ Added gallery section"
 
-echo "<footer>Footer created</footer>" >> index.html
-git add .
-git commit -m "6️⃣ Added footer"
-
-echo "style.css" > style.css
-git add style.css
-git commit -m "7️⃣ Added CSS file"
-
-echo "body { background: lightblue; }" >> style.css
-git add .
-git commit -m "8️⃣ Updated CSS background color"
-
-echo "h1 { color: darkblue; }" >> style.css
-git add .
-git commit -m "9️⃣ Styled headings"
-
-echo "/* final tweaks */" >> style.css
-git add .
-git commit -m "🔟 Final tweaks done"
+echo "<footer>Footer cre
 
 "
