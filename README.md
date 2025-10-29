@@ -31,12 +31,6 @@ echo "body { background: lightblue; }" >> style.css
 git add .
 git commit -m "8️⃣ Updated CSS background color"
 
-echo "h1 { color: darkblue; }" >> style.css
-git add .
-git commit -m "9️⃣ Styled headings"
-
-echo "/* final tweaks */" >> style.css
-git add .
-git commit -m "🔟 Final tweaks done"
+echo "h1 { color: darkblue; }" >> s
 
 "
